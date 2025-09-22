@@ -1,0 +1,57 @@
+{
+  "theme": "Default",
+  "preferredEditor": "vscode",
+  "checkpointing": {
+    "enabled": true,
+    "interval": 10
+  },
+  "selectedAuthType": "oauth-personal",
+  "mcpServers": {
+    "consul-mcp": {
+    "command": "node",
+    "args": [
+    "/Users/jed/consul-mcp-server/build/index.js"
+      ]
+    },
+    "mcp_nomad": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--platform",
+        "linux/amd64",
+        "-e", "NOMAD_ADDR=http://10.10.10.7:4646",
+        "mcpnomad/server:latest"
+      ]
+    },
+    "mcp_vault": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--platform",
+        "linux/amd64",
+        "-e",
+        "VAULT_ADDR=https://10.10.10.7:8200",
+        "-e",
+        "VAULT_TOKEN=hvs.your-vault-token",
+        "ashgw/vault-mcp:latest"
+      ]
+    },
+   "Unifi-network-mcp": {
+     "command": "docker",
+     "args": [
+       "run", "--rm", "-i",
+       "-e", "UNIFI_HOST=10.1.1.1",
+       "-e", "UNIFI_USERNAME=moonsuit",
+       "-e", "UNIFI_PASSWORD=Yh6foyrh.Swlf.",
+       "-e", "UNIFI_PORT=443",
+       "-e", "UNIFI_SITE=default",
+       "-e", "UNIFI_VERIFY_SSL=false",
+       "ghcr.io/sirkirby/unifi-network-mcp:latest"
+    ]
+  }
+ }
+}

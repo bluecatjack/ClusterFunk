@@ -1,0 +1,33 @@
+alive: inigo.global 10.10.10.7:4648
+alive: comedian.global 10.10.10.14:4648
+clock: 1
+clock: 2
+clock: 3
+clock: 4
+clock: 5
+alive: revenge.global 10.10.10.9:4648
+clock: 6
+alive: inigo.global 10.10.10.7:4648
+alive: revenge.global 10.10.10.9:4648
+clock: 117
+alive: comedian.global 10.10.10.14:4648
+alive: inigo.global 10.10.10.7:4648
+alive: comedian.global 10.10.10.14:4648
+alive: revenge.global 10.10.10.9:4648
+not-alive: comedian.global
+not-alive: revenge.global
+alive: inigo.global 10.10.10.7:4648
+alive: comedian.global 10.10.10.14:4648
+clock: 118
+alive: insanity.global 10.10.10.6:4648
+clock: 119
+clock: 120
+clock: 121
+alive: inigo.global 10.10.10.7:4648
+alive: insanity.global 10.10.10.6:4648
+alive: comedian.global 10.10.10.14:4648
+alive: inigo.global 10.10.10.7:4648
+alive: comedian.global 10.10.10.14:4648
+alive: insanity.global 10.10.10.6:4648
+clock: 122
+clock: 123
